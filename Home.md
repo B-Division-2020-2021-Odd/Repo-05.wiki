@@ -3,7 +3,7 @@
 
 # _**1.1 Question and answer :**_
 
-|      **Questions such as**                |                                **Answer**                                                   | **O/F/C**  |
+|      **Questions such as**                |                                **Answer**                                                   | **Objective/Function/Constraint**  |
 |-------------------------------------------|---------------------------------------------------------------------------------------------|------------|
 |1. Is machine automatic or manual          |It should be automatic                                                                       | Objective  | 
 |2. Machine should portable or fixed        |It should be portable                                                                        | Objective  | 
