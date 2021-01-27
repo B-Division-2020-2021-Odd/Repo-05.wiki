@@ -26,7 +26,7 @@
 |1. Weight of machine and balls              | It should be easy to carry and transportable|
 |2. Cost                                     | Machine should be built within low budget   |
 |3.Number of balls to be launched per minute | It should launch 6 balls per minute         |
-|4.Speed of ball to be launched              | It should travel with speed of 70kmph       |
+|4.Speed of ball to be launched              | It should travel with speed of 10kmph       |
 |5.                                          |                                             |
 
 
