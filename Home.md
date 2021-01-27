@@ -27,7 +27,7 @@
 |2. Cost                                     | Machine should be built within low budget   |
 |3.Number of balls to be launched per minute | It should launch 6 balls per minute         |
 |4.Speed of ball to be launched              | It should travel with speed of 10kmph       |
-|5.                                          |                                             |
+|5.distance a ball travels                   | It should travel different distances set according to the user|                                            
 
 
 
