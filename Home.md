@@ -10,7 +10,7 @@
 |3. What should be the size of machine      |It should be within 8.7x12x14.25 inches                                                      |Constraint  |    
 |4. how much balls it can hold at a time    |Two                                                                                          | Constraint |
 |5. how much balls to be thrown per minute  |Less than or equal to 6                                                                      | Constraint |
-|6. What should be min or max speed of ball |Min 10kmph and Max 30kmph                                                                   | Constraint |
+|6. What should be min or max speed of ball |Min 10kmph and Max 30kmph                                                                    | Constraint |
 |7.Maximum distance it can travel           |It should be within pitch limit                                                              |Constraint  |
 |8. What other features are expected        |Different types of balls it should launch ,it should detect or beep after all balls are used | Function   |
 |                                           |Detect or beep when all the balls are empty                                                  | Function   |                                                                                   
