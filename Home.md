@@ -8,7 +8,7 @@
 |1. Is machine automatic or manual          |It should be automatic                                                                       | Objective  | 
 |2. Machine should portable or fixed        |It should be portable                                                                        | Objective  | 
 |3. What should be the size of machine      |It should be within 8.7x12x14.25 inches                                                      |Constraint  |    
-|4. how much balls it can hold at a time    |Six                                                                                          | Constraint |
+|4. how much balls it can hold at a time    |Two                                                                                          | Constraint |
 |5. how much balls to be thrown per minute  |Less than or equal to 6                                                                      | Constraint |
 |6. What should be min or max speed of ball |Min 10kmph and Max 30kmph                                                                   | Constraint |
 |7.Maximum distance it can travel           |It should be within pitch limit                                                              |Constraint  |
@@ -81,5 +81,5 @@
 
 |Problem definition version 1.3                                                                                                            |
 |------------------------------                                                                                                            |
-|Design a Automatic ball launching machine which is portable , user friendly and easy to handle. it should be able to launch atleast 6 balls per minute.Machine should not exceed size 8.7x12x14.25 inches. Ball launched by machine should travel a minimum speed of 70kmph. Machine should hold all the given balls properly and launch. It should launch the balls at different distances within pitch length and launch different type of balls , Machine should beep when all the balls are empty
+|Design a Automatic ball launching machine which is portable , user friendly and easy to handle. it should be able to launch atleast 6 balls per minute.Machine should not exceed size 8.7x12x14.25 inches. Ball launched by machine should travel a minimum speed of 10kmph. Machine should hold all the given balls properly and launch. It should launch the balls at different distances within pitch length and launch different type of balls , Machine should beep when all the balls are empty
 
