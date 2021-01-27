@@ -57,7 +57,7 @@
                                                                                                 
 | SI No.|                    Constraints                               |
 |-------|----------------------------------------------------          |
-| 01    | It should have weight maximum 5kg                            |
+| 01    | It should have weight maximum 3kg                            |
 | 02    | Machine should be able to launch atleast 6 balls per minute  |
 | 03    | It should be  within budget of Rs.4000                       |
 | 04    | It should have dimensions 8.7x12x14.25 inches                |
@@ -73,7 +73,7 @@
 
 | SI No.|                    Functions                                        |
 |-------|----------------------------------------------------                 |
-| 01    | Launch the ball at different distances within pitch length limit    |
+| 01    | Launch the ball at different distances within pitch length limit set according to customer   |
 | 02    | Launch different types of balls                                     |
 | 03    | Should detect or beep when all the balls are empty                  |
 | 04    |                                                                     |
