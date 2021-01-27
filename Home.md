@@ -10,7 +10,7 @@
 |3. What should be the size of machine      |It should be within 8.7x12x14.25 inches                                                      |Constraint  |    
 |4. how much balls it can hold at a time    |Six                                                                                          | Constraint |
 |5. how much balls to be thrown per minute  |Less than or equal to 6                                                                      | Constraint |
-|6. What should be min or max speed of ball |Min 70kmph and Max 140kmph                                                                   | Constraint |
+|6. What should be min or max speed of ball |Min 10kmph and Max 30kmph                                                                   | Constraint |
 |7.Maximum distance it can travel           |It should be within pitch limit                                                              |Constraint  |
 |8. What other features are expected        |Different types of balls it should launch ,it should detect or beep after all balls are used | Function   |
 |                                           |Detect or beep when all the balls are empty                                                  | Function   |                                                                                   
@@ -19,7 +19,7 @@
 
 
 
-## 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements 
+## 1.2 Obtaining the information through basic survey and customer interaction and listing out requirements
 
 | **Observation and from Lit.Survey**        |           **Requirements**                  |
 |--------------------------------------------|-------------------------------------------- |
@@ -31,8 +31,8 @@
 
 
 
-## **1.3 Identify client's objectives**
-### Step 1: Prepare a list of design objectives
+## **1.3 Identifying client's objectives**
+### Step 1:list of design objectives
 
 
 
@@ -61,7 +61,7 @@
 | 02    | Machine should be able to launch atleast 6 balls per minute  |
 | 03    | It should be  within budget of Rs.4000                       |
 | 04    | It should have dimensions 8.7x12x14.25 inches                |
-| 05    | The launched ball should travel with min speed of 70kmph     |
+| 05    | The launched ball should travel with min speed of 10kmph     |
 | 06    |                                                              |
 
 |Problem definition version 1.2                                                                                                            |
