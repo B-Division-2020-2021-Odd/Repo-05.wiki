@@ -29,9 +29,9 @@
 |--------------------------------------------|-------------------------------------------- |
 |1. Weight of machine and shuttlecock           | It should be easy to carry and transportable|
 |2. Cost                                     | Machine should be built within low budget   |
-|3.Number of shuttlecock to be launched per minute | It should launch 6 balls per minute         |
-|4.Speed of shuttlecock to be launched              | It should travel with speed of 10kmph       |
-|5.distance a shuttlecock travels                   | It should travel different distances set according to the user|                                            
+|3.Number of shuttlecock to be launched per minute | It should launch 10 shuttlecocks per minute         |
+|4.Speed of shuttlecock to be launched              | It should travel with  min speed of 10kmph       |
+|5.distance a shuttlecock travels                   | It should travel  3 different distances set according to the user|                                            
 
 
 
@@ -52,7 +52,7 @@
 
 |Problem definition version 1.1                                                                                                            |
 |------------------------------                                                                                                            |
-|Design a automatic shuttlecock launching machine which is portable,user friendly and detect or beep after all the shuttlecocks are empty in the machine. it should be easy to handle.
+|Design a automatic shuttlecock launching machine which is portable,user friendly and detect or beep after all the shuttlecocks are empty in the machine. it should be easy to handle and make less noise.
                 
 
 
@@ -70,7 +70,7 @@
 
 |Problem definition version 1.2                                                                                                            |
 |------------------------------                                                                                                            |
-|Design automatic shuttlecock launching machine which is portable , user friendly and beep after all shuttlecock are empty in machine. It should be able to launch atleast 10 shuttlecocks per minute . machine should not exceed size 8.7x12x14.25 inches. The shuttlecock launched should travel with minimum speed of 10kmph and a maximum of 30kmph |
+|Design automatic shuttlecock launching machine which is portable , user friendly and beep after all shuttlecock are empty in machine.we should design such that it holds 10 shuttlecocks at a time and makes less noise.It should be able to launch atleast 10 shuttlecocks per minute . machine should not exceed size 8.7x12x14.25 inches.the machine weight should not exceed 3kg and should be built within Rs4000.The shuttlecock launched should travel with minimum speed of 10kmph and a maximum of 30kmph |
 
 
 ## _**1.5 Establish Functions**_
@@ -86,5 +86,5 @@
 
 |Problem definition version 1.3                                                                                                            |
 |------------------------------                                                                                                            |
-|Design a Automatic shuttlecock launching machine which is portable , user friendly and easy to handle. it should be able to launch atleast 6 balls per minute.Machine should not exceed size 8.7x12x14.25 inches. shuttlecock launched by machine should travel a minimum speed of 10kmph. Machine should hold all the given balls properly and launch. It should launch the balls at different distances within pitch length and launch different type of balls , Machine should beep when all the balls are empty
+|Design a Automatic shuttlecock launching machine which is portable , user friendly and easy to handle. it should be able to launch atleast 10 shuttlecocks per minute.Machine should not exceed size 8.7x12x14.25 inches. shuttlecock launched by machine should travel a minimum speed of 10kmph. Machine should hold all the given shuttlecocks properly and launch.the machine weight should not exceed 3kg and should be built within Rs4000. It should launch the shuttlecocks at 3 different distances within 10 metres and launch both feather cock and plastic cock. Machine should beep when all the shuttlecocks are empty and launch at three different angles.
 
